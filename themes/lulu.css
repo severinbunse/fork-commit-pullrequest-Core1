@@ -1,10 +1,22 @@
+
+
 html {
+    background: #fde2e4;
 }
 
 body {
+    font-family: Helvetica, sans-serif;
+    border: 4px solid #f4a6b7;
+    background-color: #fff0f3;
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    box-sizing: border-box;
 }
 
 ::selection {
+    background-color: #e1bee7;
+    color: #5e4169;
 }
 
 #theme-switcher {
@@ -20,40 +32,32 @@ select {
 }
 
 h1 {
+    color: #b39ddb;
 }
 
 h1::first-letter {
+    color: #9575cd;
 }
 
 time {
+    color: #b76e85;
 }
 
 p {
+    color: #5a3d46;
 }
 
 ol {
 }
 
 li {
+    color: #5a3d46;
 }
 
 li:hover {
+    color: #b39ddb;
 }
 
 li::marker {
-}
-
-strong {
-}
-
-code {
-}
-
-a {
-}
-
-a:visited {
-}
-
-a:hover {
+    color: #b39ddb;
 }

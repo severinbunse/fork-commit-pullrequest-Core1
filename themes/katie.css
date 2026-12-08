@@ -1,31 +1,19 @@
-
-html {
-  background-color: #e8e2d4;
-  scroll-behavior: smooth;
-}
-
 body {
-  background-color: #f1ebdd;
-  color: #282820;
-  font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.8;
-  margin: 0;
+    background-color: #1a1a1a;
+    color: #f5e6d3;
+    font-family: Georgia, serif;
 }
 
-::selection {
-  background-color: #8b382d;
-  color: #f1ebdd;
+h1 {
+    color: #d98b45;
+    text-align: center;
 }
 
-#theme-switcher {
-  background-color: #e5dfd0;
-  border-bottom: 1px solid #b8ae99;
-  padding: 16px 5%;
-  font-family: monospace;
-  font-size: 12px;
-  letter-spacing: 1px;
+button {
+    background-color: #783f35;
+    color: white;
+    border-radius: 12px;
 }
-
 label {
   color: #77745f;
   text-transform: uppercase;
